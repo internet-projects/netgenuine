@@ -21,7 +21,7 @@ A result is a signal, not proof. It can get a human text wrong, especially plain
 - **Hugging Face playground:** [Try it free on Hugging Face](https://huggingface.co/spaces/netprojects/netgenuine-playground)
 - **Free plan, no card:** [Start free](https://netprojects.com/netgenuine-ai-detection). A free account gives you 5,000 words a day (60,000 a month), up to 1,500 words a check.
 - **Web app:** [Open the NetGenuine™ web app](https://netprojects.com/netgenuine-ai-detection/app)
-- **Chrome extension:** [Add to Chrome](https://chromewebstore.google.com/detail/netgenuine-ai-detector-ch/kdphghommdhokkcjdlhicpplbaeabchj). Select some text on any page, or check the whole article, and get the same verdict as on the site.
+- **Chrome extension:** [Get the NetGenuine™ AI detector for Chrome](https://chromewebstore.google.com/detail/netgenuine-ai-detector-ch/kdphghommdhokkcjdlhicpplbaeabchj). Select some text on any page, or check the whole article, and get the same verdict as on the site.
 
 ## API
 
