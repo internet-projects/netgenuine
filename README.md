@@ -69,4 +69,6 @@ We test every version of the model on held-out writing by people and by AI befor
 
 ---
 
+© 2026 Internet Projects Ltd. All rights reserved. See [LICENSE](LICENSE). No part of this repository may be copied or reused without written permission.
+
 By [NetProjects™](https://netprojects.com/)
